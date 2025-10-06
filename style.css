@@ -1,0 +1,100 @@
+@font-face {
+    font-family: stein;
+    src: url(./Fonts/SteinerLight-JR1o.ttf);
+}
+@font-face {
+    font-family: rook;
+    src: url(./Fonts/RookCastleOblique-nAyVP.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    overflow: hidden;
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+}
+#main #nav{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+    margin-top: 28px;
+}
+#main #nav a{
+    text-decoration: none;
+    color: black;
+    padding: 17px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+#main #nav h4{
+    font-size: 23px;
+    font-family: stein;
+    font-weight: 900;
+    text-transform: uppercase;
+    color: rgb(19, 88, 91);
+}
+#main>h1{
+    font-size: 250px;
+    text-align: center;
+    padding-top: 7%;
+    font-family:stein;
+    font-style: italic;
+    font-weight: 600;
+    color: rgb(19, 88, 91);
+}
+#btm-left{
+    width: 250px;
+    margin-left: 60px;
+}
+#btm-left>h3{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    color: rgb(19, 88, 91);
+    font-size: 23px;
+}
+#btm-left p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 100;
+}
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    margin: 50px;
+}
+#bottombar a{
+    padding-top: 40px;
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-family: rook;
+}
+#main #first{
+    position: absolute;
+    left: 65%;
+    bottom: 20%;
+    height: 300px;
+    border-radius: 48px;
+    z-index: 99;
+}
+#main #second{
+    position: absolute;
+    height: 240px;
+    left: 54%;
+    border-radius: 48px;
+}
+#main #third{
+    position: absolute;
+    height: 300px;
+    left: 45%;
+    bottom: 28%;
+    z-index: -1;
+    border-radius: 48px;
+}
